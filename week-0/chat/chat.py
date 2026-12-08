@@ -10,5 +10,8 @@ def ask_claude(prompt):
     return result.stdout
 
 
-response = ask_claude("In one sentence, what is CS50?")
+prompt = input("Prompt: ")
+
+response = ask_claude(prompt)
+
 print(response)
