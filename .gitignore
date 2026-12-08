@@ -1,0 +1,15 @@
+# Segredos
+.env
+.env.*
+
+# Python
+__pycache__/
+.venv/
+
+# C (arquivos compilados)
+*.o
+a.out
+*.exe
+
+# Soluções dos problem sets (ficam só no seu PC)
+psets/
